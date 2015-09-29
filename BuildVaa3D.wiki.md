@@ -213,13 +213,13 @@ In addition to the shell script/qmake based build system described above, there 
 
 <blockquote>Use some Windows machine, where we have already installed all of the prerequisites.</blockquote>
 
-<ol><li>Install Visual Studio 2010 Professional.  You need the "Professional" version to be able to build 64-bit binaries.  NeuronAnnotator needs to be built in 64-bit mode.<br>
+<ol><li>Install Visual Studio 2010 Professional.  You need the "Professional" version to be able to build 64-bit binaries.  NeuronAnnotator needs to be built in 64-bit mode.<br> <b>Get VS2010 Professional here: http://download.microsoft.com/download/4/0/E/40EFE5F6-C7A5-48F7-8402-F3497FABF888/X16-42555VS2010ProTrial1.iso</b>
 </li><li>Install CMake. CMake is the meta build system we use for Vaa3D.  Instead of using qmake.<br>
 </li><li>Install TortoiseSVN.  TortoiseSVN is a convenient graphical subversion source control client for Windows.<br>
 </li><li>Install 7zip.  7zip is a great free tool for unpacking zip, gz, and tar files on Windows.<br>
 </li><li>Install NSIS.  NSIS is a free Windows installer maker.  Building the PACKAGE target in our Visual Studio project will create an NSIS Vaa3D installer.<br>
 </li><li>Install Perl.  Make sure perl is on your PATH.  I like to use Path Editor to manipulate the Windows path.  Perl is needed for the Qt build from source process.<br>
-</li><li>Install fftw.  Don't forget to create the lib files (i.e. follow the directions).  This fast Fourier transform library is used by the Vaa3D istitch plugin.  Add the fftw library location to your PATH.<br>
+</li><li>Install fftw.  Don't forget to create the lib files (i.e. follow the directions).  This fast Fourier transform library is used by the Vaa3D istitch plugin.  Add the fftw library location to your PATH.<br> <b>Z: You might find some existing fftw .lib files in winlib64 folder under common_libs, but since their version is unclear it is better to build your own.</b>
 </li><li>Install Qt version 4.7.4 built using MSVC10 in 64-bit mode.  You probably need to build it yourself, unless you can find it here or here.  Last time I looked, those sites only had binaries for 32-bit platforms, or for MSVC2008.  You need 64-bit MSVC2010.<br>
 </li><li>Unpack the qt source code exactly where you want the binaries to end up.  Because the qmake tool remembers where it was built, and expects to still be there.  Probably build it under "C:\Qt\4.7.4_x64_MSVC2010\"  <a href='ftp://ftp.qt.nokia.com/qt/source/qt-everywhere-opensource-src-4.7.4.zip'>ftp://ftp.qt.nokia.com/qt/source/qt-everywhere-opensource-src-4.7.4.zip</a>
 <ul><li>Put the new Qt bin folder on your PATH.<br>
@@ -247,6 +247,8 @@ In addition to the shell script/qmake based build system described above, there 
 </li><li>For Mac OS X 10.8+, please set   CMAKE_CXX_FLAG = -stdlib=libstdc++  ( to avoid QT related errors).<br>
 </li><li>Press the "Configure" button.  On Mac, select "Unix Makefiles" as the generator type, when prompted.  (Even if you use Eclipse IDE, select "Unix Makefiles"; trust me).  Troubleshoot any error or warning messages that appear.  This is the point where you might need to manually build some libraries.  Look over the displayed parameter values.<br>
 </li><li>Keep pressing "Configure" until the "Generate" button becomes enabled.  Press Generate.<br>
+<b>If you encounter issues, check the error log. If you encounter Lnk1123 error, use the procedure here: http://blogs.msdn.com/b/heaths/archive/2011/04/01/visual-c-2010-sp1-compiler-update-for-the-windows-sdk-7-1.aspx and build installed the packages in the order specified by the link.</b>
+<b>Z: here I encountered issues where I had to set some CMake variables manually. Set you FFTW_INCLUDE_DIR to wherever you have extracted the FFTW official release package. FFTW_LIBRARY should point to the libfftw3f-3.lib you have made.</b>
 </li><li>(Windows) Open the new Vaa3D.sln file in the build_cmake folder with Visual Studio 2010 Professional.  In the combobox pulldowns on the toolbar, select "Release" mode and "x64" platform.  In the Solution Explorer panel on the left, right click the ALL_BUILD rule and select "Build".  When that completes, right click the v3d target, and select "Set as Startup Project".  Now type "ctrl-F5" to launch Vaa3D from the IDE.<br>
 </li><li>(Mac and Linux) Manually build VAA3D for the first time by opening a Terminal, cd to the build_cmake directory you created, and type "make".<br>
 </li><li>Configure your IDE to build VAA3D by issuing the "make" command in the build_cmake directory.<br>
