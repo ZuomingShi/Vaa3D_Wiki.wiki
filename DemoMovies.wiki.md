@@ -1,4 +1,4 @@
-<font color='blue'>Test Note: this site still under construction and more movies will be added. To follow our newest movies, visit our <a href='http://www.youtube.com/vaa3d'>Youtube Channel</a>. </font>
+<font color='blue'>Note: this site still under construction and more movies will be added. To follow our newest movies, visit our <a href='http://www.youtube.com/vaa3d'>Youtube Channel</a>. </font>
 <font color='red'>If you are using ipad and cannot watch the Youtube movies directly, you can click the links. </font>
 
 
