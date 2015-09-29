@@ -1,1 +1,1 @@
-Welcome to the Vaa3D_Wiki wiki!
+This is an unofficial clone of Vaa3D Wiki for temporary purposes. If you do not know why you are here, please visit https://github.com/Vaa3D/Vaa3D_Wiki/wiki/Vaa3D-Wiki for the official wiki.
