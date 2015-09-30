@@ -2,10 +2,13 @@
 <br>
 <b>
 <br>
-Zuoming's notes on using new VS versions:<br>
+Zuoming's notes on selecting between the two methods and using new VS versions:<br>
 The two provided Windows methods rely on VS 2008 and VS 2010 respectively. <br>
+For now, the VS 2008 method is recommended. The plugin creator seems unstable in the VS2010 method.<br>
 It is possible to use VS 2013 as an IDE in the first method but somehow not the second. Note that we would essentially doing the same thing, just in a different IDE. To do so, there is one extra step of setting platform toolset to "Visual Studio 2008 (v90)" in the properties page of the V3D project. The executable yielded this way looks and behaves the same as one compiled in VS2008, but as this can't be verified, do it at your own risk.
 </b>
+
+
 
 # <font color='red'>Build From Source</font>
 
