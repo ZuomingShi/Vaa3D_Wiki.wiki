@@ -193,7 +193,7 @@ These were downloaded from: https://sourceforge.net/projects/boost/files/boost-b
 <br>
 <b>You may also need to change \v3d_main\common_lib\include\hdf5\H5pubconf.h line 156, commenting out the define to this:</b><br>
 <code>//#define H5_HAVE_INTTYPES_H 1</code><br>
-If you're having compile issues with inttypes.
+If you're having compile issues with inttypes.<br>
 </li><li>Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog<br>
 <b>Z: you may encounter errors about missing stdint.h, if so, copy it from a newer version of Visual Studio (2010 worked for me).</b><br>
 <b>Z: running the build immediately afterward worked for me initially but later on produced fatal exceptions on startup. if you encounter this, follow the directions below works.</b><br>
