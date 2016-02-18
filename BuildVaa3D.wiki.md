@@ -179,10 +179,17 @@ To build Vaa3D (32bit and 64bit) on Windows 7 (64bit) using MS Visual Studio 200
 </li><li>Double click "vaa3d_msvc.vcproj" in "v3d_main\v3d" folder and open it in MS Visual Studio 2008<br>
 </li><li>Choose building in "Release" mode in MS Visual Studio 2008<br>
 </li><li>Choose building in "Win32" (for 32bit building) or "x64" (for 64bit building) mode in vaa3d_msvc Property Pages (by right-click v3d_msvc project icon in the left column in workspace in MS Visual Studio 2008) or just on the toolbar<br><b>Z: The x64 option was initially missing for me, you need to select <New> to create a platform and select x64 as the new platform. Select "Win32" under "copy settings from".</b><br>
+<br>
 <b>Tim: Need to include hdf5 libraries now. Go to Project Properties... Configuration Properties... Linker... Input... Additional Dependencies... and add these three files:</b><br>
 <code>..\common_lib\winlib64\libhdf5.lib</code><br>
 <code>..\common_lib\winlib64\libszip.lib</code><br>
 <code>..\common_lib\winlib64\libzlib.lib</code><br>
+<br>
+Also add this for release build:<br>
+<code>..\common_lib\winlib64\libboost_regex-vc90-mt-1_46.lib</code><br>
+or this for debug:<br>
+<code>..\common_lib\winlib64\libboost_regex-vc90-mt-gd-1_46.lib</code><br>
+These were downloaded from: https://sourceforge.net/projects/boost/files/boost-binaries/1.46.1/<br>
 </li><li>Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog<br>
 <b>Z: you may encounter errors about missing stdint.h, if so, copy it from a newer version of Visual Studio (2010 worked for me).</b><br>
 <b>Z: running the build immediately afterward worked for me initially but later on produced fatal exceptions on startup. if you encounter this, follow the directions below works.</b><br>
