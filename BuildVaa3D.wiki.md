@@ -190,6 +190,10 @@ or this for debug:<br>
 <code>..\common_lib\winlib64\libboost_regex-vc90-mt-gd-1_46.lib</code><br>
 <br>
 These were downloaded from: https://sourceforge.net/projects/boost/files/boost-binaries/1.46.1/<br>
+<br>
+<b>You may also need to change \v3d_main\common_lib\include\hdf5\H5pubconf.h line 156, commenting out the define to this:</b><br>
+<code>//#define H5_HAVE_INTTYPES_H 1</code><br>
+If you're having compile issues with inttypes.
 </li><li>Choose menu "Build->Build Solution F7" to build the solution. A popup dialog will appear to ask to save solution file for this project. Just click "OK" in this dialog<br>
 <b>Z: you may encounter errors about missing stdint.h, if so, copy it from a newer version of Visual Studio (2010 worked for me).</b><br>
 <b>Z: running the build immediately afterward worked for me initially but later on produced fatal exceptions on startup. if you encounter this, follow the directions below works.</b><br>
